@@ -9,7 +9,7 @@
 
 body{
     font-family: Arial, Helvetica, sans-serif;
-    background:#f5f6fa;
+    background:#ffdbe6; /* baby pink */
     margin:0;
     padding:50px;
     text-align:center;
@@ -62,30 +62,40 @@ h1{
     color:white;
 }
 
-/* couleurs différentes selon la page */
+/* couleurs des pages */
 
 .table{
-    border-top:5px solid #3498db;
+    border-top:5px solid #98dba7;
 }
 
 .table .btn{
-    background:#3498db;
+    background:#98dba7;
 }
 
 .nombre{
-    border-top:5px solid #9b59b6;
+    border-top:5px solid #8ab8ea;
 }
 
 .nombre .btn{
-    background:#9b59b6;
+    background:#8ab8ea;
 }
 
 .eau{
-    border-top:5px solid #27ae60;
+    border-top:5px solid #d8a8d4;
 }
 
 .eau .btn{
-    background:#27ae60;
+    background:#d8a8d4;
+}
+
+/* nouvelle page */
+
+.mois{
+    border-top:5px solid #ae8fc8;
+}
+
+.mois .btn{
+    background:#ae8fc8;
 }
 
 </style>
@@ -95,7 +105,7 @@ h1{
 <body>
 
 <h1>Bienvenue sur mon site</h1>
-<p class="subtitle">Choisissez une page pour explorer les exercices PHP.</p>
+<p class="subtitle">Choisissez une page :</p>
 
 <div class="container">
 
@@ -115,6 +125,12 @@ h1{
 <h3>État de l'eau</h3>
 <p>Détermine l'état de l'eau selon la température.</p>
 <a class="btn" href="etat-eau.php">Ouvrir</a>
+</div>
+
+<div class="card mois">
+<h3>Nombre de jours dans un mois</h3>
+<p>Indique combien de jours contient un mois donné.</p>
+<a class="btn" href="mois">Ouvrir</a>
 </div>
 
 </div>
